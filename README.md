@@ -2,7 +2,9 @@
 
 Transforms an **11th Gen Kindle (MT8110)** into an automated, always-on digital photo frame with a custom 3D-printed enclosure, on-demand grayscale image processing, and persistent remote SSH access over WireGuard and Cloudflare Tunnel for maintenance.
 
-PHOTO_HERE
+|front|back|interior|
+|---|---|---|
+|![Front](assets/front.png)|![Back](assets/back.png)|![Interior](assets/internal.png)|
 
 
 ## Context
